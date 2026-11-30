@@ -17,7 +17,7 @@ until clients and work are complete.
 | DP-04 | Email-gated sample download | Form + validation; server stores email; returns download URL; consent | DP-03 | **Done** | `business/website/sample-dossier.html`, `api/sample-dossier/` |
 | DP-05 | Privacy update for email capture | Privacy notice covers sample-request emails, purpose, retention, processors | DP-04 | **Done** | `business/website/privacy.html` |
 | DP-06 | Design-partner programme | Offer, exchange, guardrails, selection, metrics documented | — | **Done** | `../outreach/design-partner-programme.md` |
-| DP-07 | Design-partner target list (10) | 10 Tier-1 leads with why-fit and first-touch angle | DP-06 | **Done** | `../outreach/design-partner-programme.md` §5 |
+| DP-07 | Design-partner target list | **21 verified ready-to-call** MSMEs + 10 Tier-1 leads with why-fit and first-touch angle | DP-06 | **Done** | `../outreach/leads-msme-ready.md`, `../outreach/leads-priority.md` |
 | DP-08 | Outreach sequence + tracking | Call-first sequence; log in `tracker.md`; design-partner flag | DP-06 | **Done** | `../outreach/trial-playbook.md` |
 | DP-09 | Review claim (independent specialist) | Written review obtained; claim added only then | DP-03 + clients | **Deferred** | — |
 | DP-10 | Accredited verifier partnership | Named partner body; independence documented | DP-09 | **Deferred** | — |

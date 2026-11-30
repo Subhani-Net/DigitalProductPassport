@@ -1,17 +1,53 @@
 # Priority Leads — Contact-Ready Call Sheet (India exporters)
 
-Turns the 51-lead directory (`leads-india-exporters.md`) into a **call sequence**. Status lives in
-`tracker.md`; this file is the "who to call next and why" layer. Contacts are **not verified** —
-use the website contact page, LinkedIn company page, or IndiaMART seller page, and ask for the
-**owner / export head**. Never invent an email or phone number.
+Turns **72 leads** (51 in `leads-india-exporters.md` + 21 verified ready-to-call in
+`leads-msme-ready.md`) into a **call sequence**. Status lives in `tracker.md`; this file is the
+"who to call next and why" layer. The **Tier 0** batch has supplied phone/email — **re-verify
+before calling**. For the rest, use the website contact page, LinkedIn, or IndiaMART, and ask for
+the **owner / export head**. Never invent an email or phone number.
 
 ## How to work it
 
-1. **10 calls a week** from Tier 1, then Tier 2.
+1. **10 calls a week** from **Tier 0**, then Tier 1, then Tier 2.
 2. **Call first.** Get the export/owner name; then send the one-pager on WhatsApp/email.
 3. **Log the same day** in `tracker.md` (stage, last touch, next action, next date).
 4. **One at a time** — no mass email. Personalise the angle by segment.
 5. Boundary in every conversation: **"verifier-ready, not verified."**
+
+---
+
+## Tier 0 — verified ready-to-call (call these first)
+
+Direct phone/WhatsApp supplied. Log in tracker rows 52–66.
+
+| # | Company | Segment | Phone / WhatsApp | First-touch angle | Tracker |
+|---|---|---|---|---|---|
+| 1 | S.K. Industries | Fasteners | +91 98159 76068 / +91 98159 86068 | "Forged fasteners (7318) to DE/UK/GR/NL — free pilot for a verifier-ready SEE." | 52 |
+| 2 | Alument Industries | Aluminium | +91 99138 22221 | "Aluminium profiles to Europe — actual SEE vs default; free pilot." | 53 |
+| 3 | Sagar Aluminium Extrusion | Aluminium | +91 99989 00536 | "Aluminium profiles/bars to the EU — free pilot (closed Wednesdays)." | 54 |
+| 4 | Rattan Industries | Fasteners | +91 95925 42700 / +91 92161 34270 | "Forged fasteners to DE/FR/UK — default exposure; free pilot." | 55 |
+| 5 | Joneja Bright Steels | Bright bars | +91 98701 07279 / +91 129 4064485 | "Bright bars to Germany — wire-rod precursor mass balance; free pilot." | 56 |
+| 6 | Hexforge Inc. | Fasteners | +91 96194 44982 | "SS fasteners (7318) to the EU — mill-level CBAM data; free pilot." | 57 |
+| 7 | Renusha Engineering | Bright bars | +91 80807 28441 | "Bright bars to Europe — build the evidence from your documents." | 58 |
+| 8 | Dynamic Steel Forge | Flanges/Fittings | +91 88661 14079 | "Forged flanges/fittings to the EU — precursor tracking; free pilot." | 59 |
+| 9 | KMS Multi Engineers | Flanges | +91 79906 88545 | "EN 10204 3.1 flanges — turn your MTCs into a verifier-ready pack." | 60 |
+| 10 | ALDiecast Industries | Aluminium castings | +91 99240 90418 / +91 88660 27099 | "Aluminium die castings to the EU — actual SEE beats the default." | 61 |
+| 11 | Shirbhairav Forge | Flanges/Fittings | WA +91 99695 66209; +91 22 6636 2333 | "PED-approved flanges to European pressure buyers — free pilot." | 62 |
+| 12 | Bright Steel Centre | Pipes/Fittings | +91 98338 90642 / +91 96198 51252 | "SS/CS pipes/fittings to the EU — multi-mill precursor data." | 63 |
+| 13 | Vishal Tube Industries | Flanges/Fittings | +91 98202 33443 | "DIN/ANSI flanges/fasteners — free pilot for a verifier-ready SEE." | 64 |
+| 14 | Bright Steel Overseas | Fittings/Flanges | +91 89306 24100 | "Butt-weld/forged fittings to the EU — precursor help; free pilot." | 65 |
+| 15 | Bhavani Steel Forging | Flanges/Bars | email only | "Flanges/round bars to the EU — free pilot; email only." | 66 |
+
+### Tier 0B — site-only (find the desk, then call)
+
+| # | Company | Segment | Contact route | First-touch angle | Tracker |
+|---|---|---|---|---|---|
+| 16 | Neelam Forge India | Flanges | site contact page | "EN 1092-1 flanges to DE/FR/NL/IT/ES — find the export desk." | 67 |
+| 17 | Dipti Metal Industries | Flanges | WhatsApp button on site | "DIN flanges for German/EU buyers — WhatsApp button." | 68 |
+| 18 | Real Techno Forge | Flanges | site contact | "MS/SS/Al flanges; 50k–100k pcs/month." | 69 |
+| 19 | Yashvi Impex | Flanges | site contact | "Low-MOQ flanges; ideal trial." | 70 |
+| 20 | Aarenza Die Cast | Aluminium castings | site contact | "Aluminium die castings to the EU." | 71 |
+| 21 | Star Tubes & Fittings | Flanges | site contact | "Khetwadi market flanges; find the desk." | 72 |
 
 ---
 

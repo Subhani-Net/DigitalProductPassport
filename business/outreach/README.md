@@ -6,9 +6,10 @@ Ties to `../presentation-plan.md` (the Present dimension) and the demo data pack
 | File | What |
 |---|---|
 | `funnel.md` | **Customer funnel** — 8 stages, conversion targets, channels, cadence |
-| `leads-india-exporters.md` | **51 real Indian SME exporter leads** (pipes, forgings, aluminium extrusion, fasteners, castings) |
-| `tracker.md` | **Master pipeline table** — 51 rows, contact/phone/email/stage/next action per company |
-| `leads-priority.md` | **Contact-ready call sheet** — Tier 1/2, first-touch angles, weekly call sheet |
+| `leads-india-exporters.md` | **51 Indian SME exporter leads** (pipes, forgings, aluminium extrusion, fasteners, castings) |
+| `leads-msme-ready.md` | **21 verified ready-to-call MSME exporters** (supplied phone/email; re-verify) |
+| `tracker.md` | **Master pipeline table** — 72 rows (51 + 21), contact/phone/email/stage/next action |
+| `leads-priority.md` | **Contact-ready call sheet** — Tier 0/1/2, first-touch angles, weekly call sheet |
 | `target-list.md` | Target-list template (personas + sourcing channels) |
 | `exporter-one-pager.md` | The customer-facing one-pager (send after a warm reply) |
 | `outreach-scripts.md` | Cold email + LinkedIn scripts (exporter primary, verifier, importer) |

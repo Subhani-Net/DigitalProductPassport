@@ -5,6 +5,9 @@ forgings, aluminium extrusion, and fasteners. **Contacts are not verified** — 
 website contact form or LinkedIn to find the export/sustainability lead. **Prefer actual
 manufacturers/installations** over trading houses (CBAM data lives at the installation).
 
+> **Verified ready-to-call batch:** 21 lower-end/MSME exporters with **supplied phone/email** are in
+> `leads-msme-ready.md` (tracker rows 52–72). Re-verify before calling.
+
 Priority: **H** = manufacturer + EU export focus + SME · **M** = needs verification of role/size.
 Verify: `M` = confirm manufacturer vs trader; `L` = confirm via LinkedIn/website.
 
